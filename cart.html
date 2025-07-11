@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxera</title>
+    <link
+      rel="stylesheet"
+      href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <nav>
+       <div class="logo">
+    <a href="index.html">Luxera</a>
+    
+  </div>
+      <ul class="navlinks" id="navlinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="arrivals.html">Arrivals</a></li>
+        <li><a href=offers.html">Offers</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li id="lg-bag"><a href="cart.html" class="active"><i class="far fa-shopping-bag"></i></a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+    </nav>
+
+    <section id="cart" class="section-p1">
+        <table width="100%">
+            <thead>
+                <tr>
+                    <td>Remove</td>
+                    <td>Image</td>
+                    <td>Product</td>
+                    <td>Price</td>
+                    <td>Quantity</td>
+                    <td>Subtotal</td>
+                </tr>
+            </thead>
+            <tbody id="cart-table-body">
+                <!-- Cart items will be injected here by JS -->
+            </tbody>
+        </table>
+    </section>
+
+    <section id="cart-add" class="section-p1">
+        <div id="coupon">
+             <h3>Apply Coupon</h3>
+             <div>
+                <input type="text" placeholder="Enter Your Coupon">
+                <button class="normal">Apply</button>
+             </div>
+        </div>
+
+        <div id="subtotal">
+        <h3>Cart Total</h3>
+        <table>
+            <tr>
+                <td>Cart Subtotal</td>
+                <td>$ 335</td>
+            </tr>
+            <tr>
+                <td>Shipping</td>
+                <td>Free</td>
+            </tr>
+            <tr>
+                <td><strong>Total</strong></td>
+                <td><strong>$ 335</strong></td>
+            </tr>
+        </table>
+        <button class="normal" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </section>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" id="close-checkout">&times;</span>
+        <h2>Checkout</h2>
+        <div id="checkout-summary">
+          <!-- Order summary will be injected here -->
+        </div>
+        <form id="checkout-form-modal">
+          <label for="modal-name">Full Name</label>
+          <input type="text" id="modal-name" name="name" required />
+
+          <label for="modal-email">Email</label>
+          <input type="email" id="modal-email" name="email" required />
+
+          <label for="modal-address">Shipping Address</label>
+          <input type="text" id="modal-address" name="address" required />
+
+          <label for="modal-payment">Payment Method</label>
+          <select id="modal-payment" name="payment" required>
+            <option value="">Select Payment Method</option>
+            <option value="cod">Cash on Delivery</option>
+            <option value="card">Credit/Debit Card</option>
+            <option value="bank">Bank Transfer</option>
+          </select>
+
+          <button class="primary-btn" id="place-order-btn" type="submit">Place Order</button>
+        </form>
+      </div>
+    </div>
+    <!-- Order Placed Modal -->
+    <div id="order-placed-modal" class="modal">
+      <div class="modal-content">
+        <h2>Order Placed!</h2>
+        <p>Your order has been placed successfully.</p>
+      </div>
+    </div>
+
+    <!-- Product Cards BELOW cart and checkout -->
+    <section class="section-three section" id="Arrivals">
+      <div class="card-container">
+        <div class="card">
+          <img src="Picture/Tissot.png" class="card-img" alt="Tissot Watch">
+          <h2>Tissot</h2>
+          <p>$ 3,988</p>
+          <button>Add to Card</button>
+        </div>
+        <div class="card">
+          <img src="Picture/Klassc.png" class="card-img" alt="Klassc Watch">
+          <h2>Klassc</h2>
+          <p>$ 3,988</p>
+          <button>Add to Card</button>
+        </div>
+        <div class="card">
+          <img src="Picture/citizen.png" class="card-img" alt="Citizen Watch">
+          <h2>Citizen</h2>
+          <p>$ 3,988</p>
+          <button>Add to Card</button>
+        </div>
+      </div>
+    </section>
+
+   <footer class="section-p1">
+ <div class="col">
+  <!-- <img class="logo" src="img/logo.png" width="125px" alt=""> -->
+    <div class="logo">Luxera</div>
+  <br>
+  <h4>Contact</h4>
+  <p><strong>Address:</strong>204 chak Husain Block Street#7</p>
+  <p><strong>Phone:</strong> (+92)304-8654411 /(+92)315-6623901</p>
+  <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</p>
+  <div class="follow">
+    <h4>Follow us</h4>
+    <div class="icon">
+      <i class="fab fa-facebook-f"></i>
+      <i class="fab fa-twitter"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-pinterest-p"></i>
+      <i class="fab fa-youtube"></i>
+    </div>
+  </div>
+ </div>
+  <div class="col">
+    <h4>About</h4>
+    <a href="#">About us</a>
+    <a href="#">Delivery Information</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms & Conditions</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div class="col">
+    <h4>My Account</h4>
+    <a href="#">Sign In</a>
+    <a href="#">View Cart</a>
+    <a href="#">My Wishlist</a>
+    <a href="#">Track My Order</a>
+    <a href="#">Help</a>
+  </div>
+
+  <div class="col install">
+   <h4>Install App</h4>
+   <p>From App Store or Google Play</p>
+   <div class="row">
+    <img src="Picture/app.jpg" alt="">
+    <img src="Picture/play.jpg" alt="">
+   </div>
+    <p>Secured Payment Gateways</p>
+    <img src="Picture/pay.jpg" alt="">
+  </div>
+
+  <div class="copyright">
+    <p>@ 2025, Redstore etc - HTML CSS Ecommerce Templete</p>
+  </div>
+
+</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
