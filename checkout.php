@@ -63,34 +63,44 @@
 </head>
 <body>
   <div class="container">
-    <h2>Checkout</h2>
+    <div class="payment-success-box">
+      <div class="success-icon">
+        <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="28" cy="28" r="28" fill="#3CB371"/>
+          <path d="M16 29.5L24.5 38L40 22.5" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h2>Order Successful!</h2>
+      <p class="success-message">Please enter your details to complete the order:</p>
 
-    <div class="cart-summary" id="cart-summary">
-      <h3>Your Selected Products</h3>
-      <div id="cart-items"></div>
-      <strong>Total: $<span id="cart-total">0.00</span></strong>
+
+
+      <form class="payment-form">
+        <input type="email" placeholder="Email Address" required />
+        <input type="text" placeholder="Card Number" maxlength="19" required />
+        <div class="payment-row">
+          <input type="text" placeholder="MM/YY" maxlength="5" required />
+          <input type="text" placeholder="CVV" maxlength="4" required />
+        </div>
+      </form>
+
+
+      <div class="order-summary">
+        <div class="order-item-row">
+          <span>Cartoon Astronaut T-Shirts x1</span>
+          <span class="order-price">$88.00</span>
+        </div>
+        <div class="order-item-row">
+          <span>Subtotal</span>
+          <span class="order-price">$88.00</span>
+        </div>
+        <div class="order-item-row total-row">
+          <span>Total</span>
+          <span class="order-price">$88.00</span>
+        </div>
+      </div>
+      <button class="pay-btn">Pay & Complete Order</button>
     </div>
-
-    <form id="checkout-form">
-      <label for="name">Full Name</label>
-      <input type="text" id="name" name="name" required />
-
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required />
-
-      <label for="address">Shipping Address</label>
-      <input type="text" id="address" name="address" required />
-
-      <label for="payment">Payment Method</label>
-      <select id="payment" name="payment" required>
-        <option value="">Select Payment Method</option>
-        <option value="cod">Cash on Delivery</option>
-        <option value="card">Credit/Debit Card</option>
-        <option value="bank">Bank Transfer</option>
-      </select>
-
-      <button class="btn" type="submit">Place Order</button>
-    </form>
   </div>
 
   <script>

@@ -17,7 +17,7 @@
 }
 /* ---Section One--- */
 .section {
-  min-height: 100vh;
+  min-height: 100%;
   width: 100%;
 }
 
@@ -496,7 +496,7 @@ align-items: center;
 
 #coupon button,
 #subtotal button {
-  background-color: #088178;
+  background-color: #06061f;
   color: #fff;
   padding: 12px 20px;
 }
@@ -588,6 +588,7 @@ footer .copyright {
 .section-p1 {
   padding: 40px 80px;
 }
+
 
 /* ---Media Queries--- */
 @media screen and (max-width: 500px) {
@@ -894,6 +895,7 @@ nav {
 .card-img {
   border-radius: 1rem;
   box-shadow: 0 2px 8px rgba(10, 29, 60, 0.07);
+  
 }
 .card button {
   border-radius: 2rem;
@@ -1162,5 +1164,99 @@ footer .copyright p {
   #checkout-form-modal button.primary-btn {
     font-size: 1rem;
     padding: 0.8rem 0;
+  }
+}
+
+/* Payment Success Box Styles */
+.payment-success-box {
+  background: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 32px rgba(10, 29, 60, 0.18);
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 2.5rem 2rem 2rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.success-icon {
+  margin-bottom: 1.2rem;
+}
+.success-message {
+  color: #3cb371;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+.payment-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+.payment-form input {
+  padding: 0.9rem 1rem;
+  border-radius: 0.7rem;
+  border: 1px solid #e2e9e1;
+  font-size: 1rem;
+  background: #f7f7fa;
+  margin-bottom: 0.2rem;
+}
+.payment-row {
+  display: flex;
+  gap: 0.7rem;
+}
+.payment-row input {
+  flex: 1;
+}
+.order-summary {
+  width: 100%;
+  margin-bottom: 1.2rem;
+}
+.order-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.08rem;
+  margin-bottom: 0.3rem;
+}
+.order-price {
+  color: #3cb371;
+  font-weight: 600;
+}
+.total-row {
+  border-top: 1px dashed #ccc;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  font-weight: bold;
+}
+.pay-btn {
+  background: linear-gradient(90deg, #3cb371 0%, #11998e 100%);
+  color: #fff;
+  padding: 1rem 0;
+  border: none;
+  width: 100%;
+  font-size: 1.1rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  box-shadow: 0 2px 8px rgba(10, 29, 60, 0.07);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  margin-top: 0.5rem;
+}
+.pay-btn:hover {
+  background: linear-gradient(90deg, #11998e 0%, #3cb371 100%);
+  transform: scale(1.03);
+}
+@media (max-width: 600px) {
+  .payment-success-box {
+    max-width: 98vw;
+    padding: 1.2rem 0.5rem 1rem 0.5rem;
+  }
+  .payment-form input {
+    font-size: 0.98rem;
+    padding: 0.7rem 0.7rem;
   }
 }

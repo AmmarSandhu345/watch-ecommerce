@@ -51,7 +51,7 @@
     <h1><i class="fas fa-check-circle"></i> Thank You!</h1>
     <p>Your order has been placed successfully.</p>
     <p>We will contact you soon with shipping details.</p>
-    <a href="index.html">Return to Home</a>
+    <a href="index.php">Return to Home</a>
   </div>
 </body>
 </html>
